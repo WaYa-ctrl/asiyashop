@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Asiya Shop — уютная детская одежда из натуральных тканей. Комфорт и стиль для ваших малышей от 0 до 12 лет." />
+  <title>Asiya Shop — детская одежда с любовью</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Промо-полоса ===== -->
+  <div class="topbar">
+    <p>✨ Бесплатная доставка от 5 000 ₽ · Возврат 14 дней · Только натуральные ткани ✨</p>
+  </div>
+
+  <!-- ===== Шапка ===== -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark">A</span>
+        <span class="logo__text">asiya<small>shop</small></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#categories">Категории</a>
+        <a href="#bestsellers">Хиты продаж</a>
+        <a href="#features">Почему мы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts" class="nav__cta">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="badge">Одежда с заботой о малыше</span>
+        <h1>Детская одежда, в&nbsp;которой хочется <span class="hl">играть</span></h1>
+        <p class="hero__lead">
+          Натуральные ткани, продуманные фасоны и тёплые расцветки. Создаём комфорт для детей от 0 до 12 лет — каждый день и в праздник.
+        </p>
+        <div class="hero__cta">
+          <a href="#categories" class="btn btn--primary">Выбрать наряд</a>
+          <a href="#bestsellers" class="btn btn--ghost">Хиты продаж</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>100%</strong><span>хлопок и лён</span></li>
+          <li><strong>0–12</strong><span>возраст, лет</span></li>
+          <li><strong>4.9★</strong><span>оценка мам</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__visual">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="hero__card hero__card--main">
+          <div class="hero__emoji">🧸</div>
+          <p>Мягкость облака</p>
+        </div>
+        <div class="hero__card hero__card--price">
+          <div class="hero__emoji sm">☁️</div>
+          <p>от <strong>890&nbsp;₽</strong></p>
+        </div>
+        <div class="hero__card hero__card--tag">
+          <div class="hero__emoji sm">🌟</div>
+          <p>Новая коллекция</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Логотипы-преимущества (маруа) ===== -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Натуральные ткани</span><span>•</span>
+      <span>Гипоаллергенно</span><span>•</span>
+      <span>Скидки до −40%</span><span>•</span>
+      <span>Доставка по всей России</span><span>•</span>
+      <span>Натуральные ткани</span><span>•</span>
+      <span>Гипоаллергенно</span><span>•</span>
+      <span>Скидки до −40%</span><span>•</span>
+      <span>Доставка по всей России</span><span>•</span>
+    </div>
+  </section>
+
+  <!-- ===== Категории ===== -->
+  <section class="section categories" id="categories">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Каталог</span>
+        <h2>Одежда для каждого случая</h2>
+        <p>Подберите образ по возрасту, сезону и настроению.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#" class="cat cat--1">
+          <div class="cat__emoji">👶</div>
+          <h3>Малыши 0–3</h3>
+          <p>Ползунки, боди, пинетки</p>
+          <span class="cat__link">Смотреть →</span>
+        </a>
+        <a href="#" class="cat cat--2">
+          <div class="cat__emoji">🧒</div>
+          <h3>Девочки</h3>
+          <p>Платья, юбки, блузы</p>
+          <span class="cat__link">Смотреть →</span>
+        </a>
+        <a href="#" class="cat cat--3">
+          <div class="cat__emoji">👦</div>
+          <h3>Мальчики</h3>
+          <p>Шорты, рубашки, худи</p>
+          <span class="cat__link">Смотреть →</span>
+        </a>
+        <a href="#" class="cat cat--4">
+          <div class="cat__emoji">🧥</div>
+          <h3>Верхняя одежда</h3>
+          <p>Куртки, пальто, комбинезоны</p>
+          <span class="cat__link">Смотреть →</span>
+        </a>
+        <a href="#" class="cat cat--5">
+          <div class="cat__emoji">🩱</div>
+          <h3>Дом и сон</h3>
+          <p>Пижамы, комплекты, носки</p>
+          <span class="cat__link">Смотреть →</span>
+        </a>
+        <a href="#" class="cat cat--6">
+          <div class="cat__emoji">🎁</div>
+          <h3>Подарочные наборы</h3>
+          <p>Идеально на выписку и праздник</p>
+          <span class="cat__link">Смотреть →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Хиты продаж ===== -->
+  <section class="section bestsellers" id="bestsellers">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Любимое</span>
+        <h2>Хиты продаж</h2>
+        <p>То, что мамы выбирают снова и снова.</p>
+      </div>
+
+      <div class="products">
+        <article class="product">
+          <div class="product__media">
+            <span class="tag tag--sale">−30%</span>
+            <div class="product__emoji">👗</div>
+            <button class="product__fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="product__body">
+            <span class="product__cat">Девочки</span>
+            <h3>Платье «Радуга»</h3>
+            <div class="product__bottom">
+              <div class="price"><span class="price__old">2 600 ₽</span><span class="price__new">1 820 ₽</span></div>
+              <button class="btn btn--mini add-to-cart" data-name="Платье «Радуга»" data-price="1820">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <span class="tag tag--hit">Хит</span>
+            <div class="product__emoji">🧶</div>
+            <button class="product__fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="product__body">
+            <span class="product__cat">Малыши</span>
+            <h3>Комплект «Облачко»</h3>
+            <div class="product__bottom">
+              <div class="price"><span class="price__new">2 490 ₽</span></div>
+              <button class="btn btn--mini add-to-cart" data-name="Комплект «Облачко»" data-price="2490">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <span class="tag tag--new">New</span>
+            <div class="product__emoji">🧥</div>
+            <button class="product__fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="product__body">
+            <span class="product__cat">Мальчики</span>
+            <h3>Худи «Космос»</h3>
+            <div class="product__bottom">
+              <div class="price"><span class="price__new">2 190 ₽</span></div>
+              <button class="btn btn--mini add-to-cart" data-name="Худи «Космос»" data-price="2190">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__media">
+            <span class="tag tag--sale">−20%</span>
+            <div class="product__emoji">🌙</div>
+            <button class="product__fav" aria-label="В избранное">♡</button>
+          </div>
+          <div class="product__body">
+            <span class="product__cat">Дом и сон</span>
+            <h3>Пижама «Звёздочки»</h3>
+            <div class="product__bottom">
+              <div class="price"><span class="price__old">1 990 ₽</span><span class="price__new">1 590 ₽</span></div>
+              <button class="btn btn--mini add-to-cart" data-name="Пижама «Звёздочки»" data-price="1590">В корзину</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Преимущества ===== -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Почему Asiya</span>
+        <h2>С заботой о малыше и маме</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature__icon">🌿</div>
+          <h3>Натуральные ткани</h3>
+          <p>Хлопок, лён и муслин премиум-класса — дышат и не раздражают кожу.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">✂️</div>
+          <h3>Удобные лекала</h3>
+          <p>Широкие горловины, мягкие резинки, швы наружу — ничего не колется.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">🚚</div>
+          <h3>Быстрая доставка</h3>
+          <p>Отправим за 1 день. Бесплатно при заказе от 5 000 ₽ по всей России.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">↩️</div>
+          <h3>Лёгкий возврат</h3>
+          <p>14 дней на возврат, если размер не подошёл. Без вопросов и лишних бумаг.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Отзывы ===== -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Отзывы мам</span>
+        <h2>Нам доверяют семьи</h2>
+      </div>
+
+      <div class="review-grid">
+        <figure class="review">
+          <div class="review__stars">★★★★★</div>
+          <blockquote>«Ткань невероятно мягкая, дочка не хочет снимать платье. Стирала уже раз пять — цвет как новый!»</blockquote>
+          <figcaption>
+            <span class="review__avatar" style="--c:#FF8FB1">А</span>
+            <div><strong>Айгерим М.</strong><span>г. Алматы</span></div>
+          </figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__stars">★★★★★</div>
+          <blockquote>«Беру уже третий комплект на выписку — подарочная упаковка выше всяких похвал, идеально для подарка.»</blockquote>
+          <figcaption>
+            <span class="review__avatar" style="--c:#7FC8A9">Д</span>
+            <div><strong>Дарья К.</strong><span>г. Москва</span></div>
+          </figcaption>
+        </figure>
+        <figure class="review">
+          <div class="review__stars">★★★★★</div>
+          <blockquote>«Худи для сына насыщенное, тёплое, но дышащее. Размерная сетка точная — попали с первого раза.»</blockquote>
+          <figcaption>
+            <span class="review__avatar" style="--c:#FFC56E">З</span>
+            <div><strong>Зарина Т.</strong><span>г. Астана</span></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Подписка / CTA ===== -->
+  <section class="newsletter">
+    <div class="container newsletter__inner">
+      <div class="newsletter__text">
+        <h2>−10% на первый заказ 🎉</h2>
+        <p>Оставьте почту — пришлём промокод и сообщим о новых коллекциях раньше всех.</p>
+      </div>
+      <form class="newsletter__form" id="subscribeForm">
+        <input type="email" placeholder="Ваша почта" required aria-label="Ваша почта" />
+        <button type="submit" class="btn btn--primary">Получить скидку</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Подвал ===== -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="logo">
+          <span class="logo__mark">A</span>
+          <span class="logo__text">asiya<small>shop</small></span>
+        </a>
+        <p>Детская одежда из натуральных тканей. Комфорт и радость для каждого малыша с 2018 года.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Telegram">Telegram</a>
+          <a href="#" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Магазин</h4>
+        <a href="#categories">Категории</a>
+        <a href="#bestsellers">Хиты продаж</a>
+        <a href="#">Новинки</a>
+        <a href="#">Распродажа</a>
+      </div>
+      <div class="footer__col">
+        <h4>Помощь</h4>
+        <a href="#">Доставка</a>
+        <a href="#">Возврат</a>
+        <a href="#">Размерная сетка</a>
+        <a href="#">Частые вопросы</a>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+        <a href="mailto:hello@asiyashop.ru">hello@asiyashop.ru</a>
+        <p class="footer__addr">Пн–Вс, 9:00–21:00</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 Asiya Shop. Все права защищены.</p>
+      <p>Сделано с ❤️ для детей</p>
+    </div>
+  </footer>
+
+  <!-- ===== Всплывающая корзина ===== -->
+  <div class="drawer-overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="cart-drawer__head">
+      <h3>Ваша корзина</h3>
+      <button class="cart-drawer__close" id="closeCart" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody">
+      <p class="cart-empty">Корзина пуста. Добавьте что-нибудь милое 🧸</p>
+    </div>
+    <div class="cart-drawer__foot">
+      <div class="cart-total">
+        <span>Итого</span>
+        <strong id="cartTotal">0 ₽</strong>
+      </div>
+      <button class="btn btn--primary btn--block">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <!-- ===== Уведомление (toast) ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
